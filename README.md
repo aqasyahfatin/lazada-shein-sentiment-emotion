@@ -75,11 +75,11 @@ lazada-shein-sentiment-emotion/
 │   └── results/      lazada_with_emotions.csv, shein_with_emotions.csv,
 │                     lazada_vader.csv, shein_vader.csv (not included)
 ├── src/
-│   └── 01_preprocess.py
+│   └── 1_preprocess.py
 ├── notebooks/
-│   ├── 02_vader_sentiment.ipynb
-│   ├── 03_nrclex_emotion.ipynb
-│   └── 04_visualisations.ipynb
+│   ├── 2_vader_sentiment.ipynb
+│   ├── 3_nrclex_emotion.ipynb
+│   └── 4_visualisations.ipynb
 └── figures/
     ├── vader/
     ├── nrclex/
