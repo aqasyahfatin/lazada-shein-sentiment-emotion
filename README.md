@@ -64,7 +64,28 @@ Due to GitHub file size restrictions (>100 MB per repository asset), raw and pro
 ## Repository Structure & Quick Start
 
 ### Directory Layout
-lazada-shein-sentiment-emotion/ ├── README.md ├── requirements.txt ├── .gitignore ├── data/ │   ├── raw/          # lazada.csv, shein.csv (excluded, >100MB) │   ├── processed/    # lazada_clean.csv, shein_clean.csv (excluded) │   └── results/      # lazada_with_emotions.csv, shein_with_emotions.csv ├── src/ │   └── 01_preprocess.py ├── notebooks/ │   ├── 02_vader_sentiment.ipynb │   ├── 03_nrclex_emotion.ipynb │   └── 04_visualisations.ipynb └── figures/ ├── vader/ ├── nrclex/ └── summary/
+```
+lazada-shein-sentiment-emotion/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   ├── raw/          lazada.csv, shein.csv (not included)
+│   ├── processed/    lazada_clean.csv, shein_clean.csv, combined_clean.csv (not included)
+│   └── results/      lazada_with_emotions.csv, shein_with_emotions.csv,
+│                     lazada_vader.csv, shein_vader.csv (not included)
+├── src/
+│   └── 01_preprocess.py
+├── notebooks/
+│   ├── 02_vader_sentiment.ipynb
+│   ├── 03_nrclex_emotion.ipynb
+│   └── 04_visualisations.ipynb
+└── figures/
+    ├── vader/
+    ├── nrclex/
+    └── summary/
+```
+
 
 ### Reproducibility Steps
 ```bash
